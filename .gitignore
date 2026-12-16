@@ -1,0 +1,8 @@
+# Do not commit publisher PDFs (copyright)
+*.pdf
+# SimVascular project data can be very large
+*.vti
+*.vtp
+*.vtu
+*.dcm
+.DS_Store
