@@ -8,9 +8,9 @@ Order matters: Tier 1 needs no software, so it is the best place to start. Citat
 
 | # | Paper | Why it matters | Status |
 |---|---|---|---|
-| 1 | Updegrove A, Wilson NM, Merkow J, Lan H, Marsden AL, Shadden SC. *SimVascular: An open source pipeline for cardiovascular simulation.* Ann Biomed Eng 45(3):525-541, 2017. doi:10.1007/s10439-016-1762-8 (checked) | The paper SimVascular asks users to cite; overview of the whole pipeline | to read |
+| 1 | Updegrove A, Wilson NM, Merkow J, Lan H, Marsden AL, Shadden SC. *SimVascular: An open source pipeline for cardiovascular simulation.* Ann Biomed Eng 45(3):525-541, 2017. doi:10.1007/s10439-016-1762-8 (checked) | The paper SimVascular asks users to cite; overview of the whole pipeline | done |
 | 2 | Lan H, Updegrove A, Wilson NM, Maher GD, Shadden SC, Marsden AL. *A re-engineered software interface and workflow for the open-source SimVascular cardiovascular modeling package.* J Biomech Eng 140(2):024501, 2018 (checked) | The current GUI and workflow, which is what I will actually use | to read |
-| 3 | Marsden AL, Esmaily-Moghadam M. *Multiscale modeling of cardiovascular flows for clinical decision support.* Appl Mech Rev 67(3):030804, 2015 (checked) | Why and how 3D models are coupled to lumped boundary conditions | to read |
+| 3 | Marsden AL, Esmaily-Moghadam M. *Multiscale modeling of cardiovascular flows for clinical decision support.* Appl Mech Rev 67(3):030804, 2015 (checked) | Why and how 3D models are coupled to lumped boundary conditions | done |
 | 4 | Wilson NM, Ortiz AK, Johnson AB. *The Vascular Model Repository: a public resource of medical imaging data and blood flow simulation results.* J Med Devices 7(4), 2013 (checked, PMC4023857) | Public models I can use for practice without patient data | to read |
 
 ## Tier 2: Boundary conditions and multiscale modelling
