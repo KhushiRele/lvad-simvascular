@@ -2,8 +2,6 @@
 
 Status key: `to read` / `reading` / `done` (with a link to the note in `notes/`).
 
-Order matters: Tier 1 needs no software, so it is the best place to start. Citation details were compiled from memory of the literature and a few web checks, so **confirm each one in Zotero (via DOI or publisher page) before relying on it**. Entries marked (checked) were confirmed against the publisher or an open archive.
-
 ## Tier 1: SimVascular and the modelling pipeline
 
 | # | Paper | Why it matters | Status |
