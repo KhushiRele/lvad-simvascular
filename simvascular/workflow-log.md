@@ -12,11 +12,11 @@ Image data -> Paths -> 2D segmentations -> Solid model -> Finite element mesh ->
 |---|---|---|
 | 24th Nov 2026 | Installed SimVascular | Installed on local machine |
 | 24th Nov 2026 | Watched the first official tutorial video | Overview of the GUI and project structure |
-| 23rd Dec 2026 | Opened my first Tutorial Project in SV | Could load image data well |
+| 23rd Dec 2026 | Opened my first Tutorial Project in SV | Loaded the Aorta1 image volume; see [Project 1](project-1/) |
 
 ## Planned (not yet done)
 
-Goal: get access to the tutorial files (see below), then work through the official material in order, writing up each step here with screenshots.
+Goal: work through the official material in order, writing up each step here. Screenshots are in the project-specific pages.
 
 - [x] Download the Demo Project and open it as an SV project
 - [ ] Create a project, load image data, and create vessel paths
