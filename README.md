@@ -38,7 +38,7 @@ This is my working plan. It will change as I learn, and the commit history and w
 ## Current status (updated Dec 2026)
 
 - Reading: in progress, notes added as each paper is finished.
-- SimVascular: installed; introductory tutorial video watched. Hands-on tutorials and simulations are planned once I have access to the tutorial project files (January 2027).
+- SimVascular: installed; tutorial image data loaded and viewed (23 Dec 2026). Next: vessel paths.
 
 I update the status column in the reading list and the workflow log as work is completed, so the commit history shows the real timeline.
 
