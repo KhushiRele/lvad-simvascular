@@ -18,3 +18,9 @@ https://www.youtube.com/watch?v=aX7lEGRhGxQ&t=69s
 ![Centerline with Volume Rendered](Centerline%20with%20Volume%20Rendered.png)
 
 https://www.youtube.com/watch?v=EHiSokUqSIw 
+
+- **28 Dec 2026:** Worked on 2D Segmentation with Level Set and the Manual method
+
+![2D Segmentation done](2D%20Segmentation%20done.png)
+
+https://www.youtube.com/watch?v=jlfkVmOU8-w 
