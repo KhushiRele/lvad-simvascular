@@ -14,6 +14,7 @@ Image data -> Paths -> 2D segmentations -> Solid model -> Finite element mesh ->
 | 24th Nov 2026 | Watched the first official tutorial video | Overview of the GUI and project structure |
 | 23rd Dec 2026 | Opened my first Tutorial Project in SV | Loaded the Aorta1 image volume; see [Project 1](project-1/) |
 | 24th Dec 2026 | Created centerline for vessel path | Loaded its images in [Project 1](project-1/) |
+| 28th Dec 2026 | Created 2D Segmentations using Level Set and Manual methods| Loaded its images in [Project 1](project-1/) |
 
 ## Planned (not yet done)
 
